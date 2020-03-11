@@ -4,6 +4,7 @@
 
 ## Constraint Layout
 - 되도록이면 평면적 구조 유지한다.
+    - 레이아웃 안에 레이아웃으로 감싸는 구조를 기피한다.
 - top, bottom, left, right 를 모두 지정해준다. (match_parent 를 사용하지 않는것이 권장사항.)
 - 묶어 사용해야 할 경우, `Group` 사용한다.
 
