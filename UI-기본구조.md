@@ -3,8 +3,9 @@
 
 
 ## Constraint Layout
-- 되도록이면 평면적 구조 유지
-- 묶어 사용해야 할 경우, `Group` 사용
+- 되도록이면 평면적 구조 유지한다.
+- top, bottom, left, right 를 모두 지정해준다. (match_parent 를 사용하지 않는것이 권장사항.)
+- 묶어 사용해야 할 경우, `Group` 사용한다.
 
 ## view id
 - id 를 지정할 때, 해당 view 의 이름을 prefix 로 지정한다. 
