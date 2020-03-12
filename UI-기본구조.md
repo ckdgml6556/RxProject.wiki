@@ -10,6 +10,7 @@
 
 ## View id
 - id 를 지정할 때, 해당 view 의 이름을 prefix 로 지정한다. 
+    - (ex. `text`, `view`, `edit` ... )
 - 해당 view 의 역할에 대해 간단하게 확인할 수 있게 작성한다.
 - id 형식은 `snake_case` 를 사용한다.
 
