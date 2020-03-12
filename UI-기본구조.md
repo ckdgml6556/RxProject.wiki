@@ -1,5 +1,5 @@
 ## 개요
-프로젝트 시작에 앞서 사용할 UI 의 기본 구조 정의
+> 프로젝트 시작에 앞서 사용할 UI 의 기본 구조 정의
 
 
 ## Constraint Layout
@@ -14,5 +14,4 @@
 - id 형식은 `snake_case` 를 사용한다.
 
 ## EditText
-- Metarial design 에서 제공하는 `Outlined text field` 를 사용함
-- [Metarial design](https://material.io/components/text-fields/#outlined-text-field)
+- Metarial design 에서 제공하는 [Outlined text field](https://material.io/components/text-fields/#outlined-text-field) 사용
