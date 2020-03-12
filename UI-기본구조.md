@@ -15,3 +15,4 @@
 
 ## EditText
 - Metarial design 에서 제공하는 `Outlined text field` 를 사용함
+- [Metarial design](https://material.io/components/text-fields/#outlined-text-field)
